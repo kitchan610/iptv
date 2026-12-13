@@ -1,7 +1,9 @@
 🕘️更新时间,#genre#
-2026-12-12 11:11:05,http://go.kdsvip.top/ysp/cctv2$订阅源
+2026-12-13 09:57:17,http://cdn5.163189.xyz/163189/cctv2$订阅源
 
 📺央视频道,#genre#
+CCTV-2,http://cdn5.163189.xyz/163189/cctv2$订阅源
+CCTV-2,http://cdn5.163189.xyz/163189/cctv2$订阅源
 CCTV-2,http://go.kdsvip.top/ysp/cctv2$订阅源
 CCTV-2,http://go.kdsvip.top/ysp/cctv2$订阅源
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
