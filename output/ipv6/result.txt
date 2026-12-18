@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-18 09:29:57,http://cdn5.163189.xyz/163189/rthk33$订阅源
+2026-12-19 00:09:14,http://cdn5.163189.xyz/163189/rthk33$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33$订阅源
@@ -15,7 +15,7 @@ CCTV-8,http://go.kdsvip.top/ysp/cctv8$订阅源
 CCTV-9,http://cdn5.163189.xyz/163189/cctv9$订阅源
 
 📡卫视频道,#genre#
-浙江卫视,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8$订阅源
-浙江卫视,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8$订阅源
+浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8$订阅源
+浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8$订阅源
 
 📡体育频道,#genre#
