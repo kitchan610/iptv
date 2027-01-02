@@ -1,26 +1,26 @@
 🕘️更新时间,#genre#
-2027-01-02 10:35:00,http://cdn5.163189.xyz/163189/rthk33$订阅源
+2027-01-03 00:51:55,http://go.kdsvip.top/ysp/cctv1$订阅源
 
 📺央视频道,#genre#
-CCTV-1,http://cdn5.163189.xyz/163189/rthk33$订阅源
-CCTV-1,http://cdn5.163189.xyz/163189/rthk33$订阅源
 CCTV-1,http://go.kdsvip.top/ysp/cctv1$订阅源
 CCTV-1,http://go.kdsvip.top/ysp/cctv1$订阅源
-CCTV-2,http://cdn5.163189.xyz/163189/cctv2$订阅源
 CCTV-2,http://go.kdsvip.top/ysp/cctv2$订阅源
+CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1799309617&sign=7e21472d59e46df6bc52c59e5935f930&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261231161337DFF57CE86DB278006E28-lQklPL$订阅源
+CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1799309617&sign=7e21472d59e46df6bc52c59e5935f930&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261231161337DFF57CE86DB278006E28-lQklPL$订阅源
 CCTV-5,http://go.kdsvip.top/ysp/cctv5$订阅源
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
 CCTV-6,http://go.kdsvip.top/ysp/cctv6$订阅源
 CCTV-7,http://go.kdsvip.top/ysp/cctv7$订阅源
 CCTV-8,http://go.kdsvip.top/ysp/cctv8$订阅源
-CCTV-9,http://cdn5.163189.xyz/163189/cctv9$订阅源
 
 📡卫视频道,#genre#
 广东卫视,http://go.kdsvip.top/ysp/gdws$订阅源
+浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8$订阅源
+浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8$订阅源
 浙江卫视,http://go.kdsvip.top/ysp/zjws$订阅源
-浙江卫视,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8$订阅源
-浙江卫视,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8$订阅源
 北京卫视,http://go.kdsvip.top/ysp/bjws$订阅源
 东方卫视,http://go.kdsvip.top/ysp/dfws$订阅源
 
 📡体育频道,#genre#
+纬来体育,https://epg.pw/stream/65161be2ecd7c7b2e054dbac30922b2673b4eff6497b77c71bb81215aa826cc4.m3u8$订阅源
+纬来体育,https://epg.pw/stream/65161be2ecd7c7b2e054dbac30922b2673b4eff6497b77c71bb81215aa826cc4.m3u8$订阅源
